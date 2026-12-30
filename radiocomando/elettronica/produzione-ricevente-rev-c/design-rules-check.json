@@ -1,0 +1,729 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-21T21:46:14",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [
+        {
+            "description": "Il campo 'Description' è diverso(CS: '', Schema: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Impronta C1",
+                    "pos": {
+                        "x": 116.78,
+                        "y": 153.2
+                    },
+                    "uuid": "270fa97d-7738-45ae-b4a7-d38b62279ee1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Il campo 'Description' è diverso(CS: '', Schema: 'Polarized capacitor')",
+            "items": [
+                {
+                    "description": "Impronta C2",
+                    "pos": {
+                        "x": 133.44,
+                        "y": 124.25
+                    },
+                    "uuid": "339acaab-a918-492b-967b-3fcd6d7da151"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Il campo 'Description' è diverso(CS: '', Schema: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Impronta C3",
+                    "pos": {
+                        "x": 130.6,
+                        "y": 110.5
+                    },
+                    "uuid": "0d9acc05-a0dc-4757-98eb-d0b518cf97cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Il campo 'Description' è diverso(CS: '', Schema: 'Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)')",
+            "items": [
+                {
+                    "description": "Impronta J1",
+                    "pos": {
+                        "x": 130.9,
+                        "y": 142.35
+                    },
+                    "uuid": "c0b7ef67-47b8-4f88-8724-f243be317c43"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Il campo 'Description' è diverso(CS: '', Schema: 'Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)')",
+            "items": [
+                {
+                    "description": "Impronta J2",
+                    "pos": {
+                        "x": 130.9,
+                        "y": 132.19
+                    },
+                    "uuid": "6274c857-5889-4060-907c-61bc3c9b963f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Il campo 'Description' è diverso(CS: '', Schema: 'Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)')",
+            "items": [
+                {
+                    "description": "Impronta J3",
+                    "pos": {
+                        "x": 132.4,
+                        "y": 149.97
+                    },
+                    "uuid": "07c57b26-9445-4f29-87f9-9d9cebc4f232"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Il campo 'Description' è diverso(CS: '', Schema: 'Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)')",
+            "items": [
+                {
+                    "description": "Impronta J4",
+                    "pos": {
+                        "x": 130.9,
+                        "y": 137.27
+                    },
+                    "uuid": "c40403d6-e1c9-4a12-91aa-69a744c05461"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Il campo 'Description' è diverso(CS: '', Schema: 'Resistor')",
+            "items": [
+                {
+                    "description": "Impronta R1",
+                    "pos": {
+                        "x": 124.4,
+                        "y": 136.0
+                    },
+                    "uuid": "cea5096a-dbd6-4180-8731-e879a75e600a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Il campo 'Description' è diverso(CS: '', Schema: 'Resistor')",
+            "items": [
+                {
+                    "description": "Impronta R2",
+                    "pos": {
+                        "x": 116.78,
+                        "y": 139.6
+                    },
+                    "uuid": "6db650a5-d370-4a1c-8059-a321aeb1b49a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Il campo 'Description' è diverso(CS: '', Schema: 'Resistor')",
+            "items": [
+                {
+                    "description": "Impronta R3",
+                    "pos": {
+                        "x": 114.3,
+                        "y": 133.46
+                    },
+                    "uuid": "671f8e32-2b46-41e5-bfa5-69744531ba86"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Il campo 'Description' è diverso(CS: '', Schema: 'Resistor')",
+            "items": [
+                {
+                    "description": "Impronta R4",
+                    "pos": {
+                        "x": 116.78,
+                        "y": 129.9
+                    },
+                    "uuid": "29843f3b-d23f-432a-b701-90a166c88db0"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Il campo 'Description' è diverso(CS: '', Schema: 'Resistor')",
+            "items": [
+                {
+                    "description": "Impronta R5",
+                    "pos": {
+                        "x": 124.4,
+                        "y": 149.97
+                    },
+                    "uuid": "2c7e7ba2-5022-4344-877a-3a2b0da92330"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Il campo 'Description' è diverso(CS: '', Schema: 'Resistor')",
+            "items": [
+                {
+                    "description": "Impronta R6",
+                    "pos": {
+                        "x": 116.78,
+                        "y": 146.2
+                    },
+                    "uuid": "e9e623b9-361b-4230-aa39-606f1f3e9dc9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Il campo 'Datasheet' è diverso(CS: '', Schema: 'https://documentation.espressif.com/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html')",
+            "items": [
+                {
+                    "description": "Impronta U1",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 136.0
+                    },
+                    "uuid": "3d8b50bb-c30a-4875-aaeb-74e91b4180bb"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-3V3-Pad1))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  1 [<no net>] di U1",
+                    "pos": {
+                        "x": 127.7,
+                        "y": 158.86
+                    },
+                    "uuid": "6c3b5e62-0f7c-4c40-8512-7a1017d45bb6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-EN-Pad2))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  2 [<no net>] di U1",
+                    "pos": {
+                        "x": 127.7,
+                        "y": 156.32
+                    },
+                    "uuid": "b3ed0806-2464-4088-ae13-56cfc839ad0e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO36{slash}VP-Pad3))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  3 [<no net>] di U1",
+                    "pos": {
+                        "x": 127.7,
+                        "y": 153.78
+                    },
+                    "uuid": "c3870f93-be94-4f23-a2f6-994791116465"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO39{slash}VN-Pad4))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  4 [<no net>] di U1",
+                    "pos": {
+                        "x": 127.7,
+                        "y": 151.24
+                    },
+                    "uuid": "d5b6e147-e69d-4ee5-b0d1-cbf960860609"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO35-Pad6))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  6 [<no net>] di U1",
+                    "pos": {
+                        "x": 127.7,
+                        "y": 146.16
+                    },
+                    "uuid": "5cf1fe61-ea1f-4713-a217-323a6663b16e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO32-Pad7))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  7 [<no net>] di U1",
+                    "pos": {
+                        "x": 127.7,
+                        "y": 143.62
+                    },
+                    "uuid": "6a0e27cc-c061-4ed2-b2ca-7af3017bcf5f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO33-Pad8))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  8 [<no net>] di U1",
+                    "pos": {
+                        "x": 127.7,
+                        "y": 141.08
+                    },
+                    "uuid": "2df68637-5159-4684-87b6-bd6b6bad6fb7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO25-Pad9))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  9 [<no net>] di U1",
+                    "pos": {
+                        "x": 127.7,
+                        "y": 138.54
+                    },
+                    "uuid": "cde463db-104a-4337-8931-64d512f80baf"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO14-Pad12))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  12 [<no net>] di U1",
+                    "pos": {
+                        "x": 127.7,
+                        "y": 130.92
+                    },
+                    "uuid": "489ef6c7-5dc3-4b29-ae02-1294fdb0eb6a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO12-Pad13))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  13 [<no net>] di U1",
+                    "pos": {
+                        "x": 127.7,
+                        "y": 128.38
+                    },
+                    "uuid": "917d7bbf-c25c-419f-a14c-a501db5d0bde"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO13-Pad15))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  15 [<no net>] di U1",
+                    "pos": {
+                        "x": 127.7,
+                        "y": 123.3
+                    },
+                    "uuid": "855d46dd-f1c1-434d-bee2-9342ec92e34e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO9{slash}SD2-Pad16))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  16 [<no net>] di U1",
+                    "pos": {
+                        "x": 127.7,
+                        "y": 120.76
+                    },
+                    "uuid": "d512f6a3-7fdf-4f61-a2fa-9c0e23f57ba0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO10{slash}SD3-Pad17))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  17 [<no net>] di U1",
+                    "pos": {
+                        "x": 127.7,
+                        "y": 118.22
+                    },
+                    "uuid": "5f1cdf19-f24a-44b0-b659-8182475689bc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO11{slash}CMD-Pad18))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  18 [<no net>] di U1",
+                    "pos": {
+                        "x": 127.7,
+                        "y": 115.68
+                    },
+                    "uuid": "f75cc281-4ece-4195-a806-bde4852a6f0c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO23-Pad21))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  21 [<no net>] di U1",
+                    "pos": {
+                        "x": 102.3,
+                        "y": 156.32
+                    },
+                    "uuid": "d18c1184-e1de-42b0-86e2-e17e6fc85f7f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO22-Pad22))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  22 [<no net>] di U1",
+                    "pos": {
+                        "x": 102.3,
+                        "y": 153.78
+                    },
+                    "uuid": "3469a63b-2926-4a37-a36e-38ec5a0bac48"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO1{slash}TX0-Pad23))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  23 [<no net>] di U1",
+                    "pos": {
+                        "x": 102.3,
+                        "y": 151.24
+                    },
+                    "uuid": "9e6ad574-21be-46bf-a334-bf532ab5d0aa"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO3{slash}RX0-Pad24))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  24 [<no net>] di U1",
+                    "pos": {
+                        "x": 102.3,
+                        "y": 148.7
+                    },
+                    "uuid": "abf9d096-5385-48dd-b9a7-479f3c1050fc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO21-Pad25))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  25 [<no net>] di U1",
+                    "pos": {
+                        "x": 102.3,
+                        "y": 146.16
+                    },
+                    "uuid": "f9dd46f0-2a9e-415f-8083-4e2a8a0b7171"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO19-Pad27))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  27 [<no net>] di U1",
+                    "pos": {
+                        "x": 102.3,
+                        "y": 141.08
+                    },
+                    "uuid": "f3e6b71e-79e0-4062-9e5b-f9d66c2f4902"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO18-Pad28))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  28 [<no net>] di U1",
+                    "pos": {
+                        "x": 102.3,
+                        "y": 138.54
+                    },
+                    "uuid": "b25591c4-9d83-4bde-9b3d-8578544937a8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO5-Pad29))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  29 [<no net>] di U1",
+                    "pos": {
+                        "x": 102.3,
+                        "y": 136.0
+                    },
+                    "uuid": "51541d01-9063-4e52-b713-5bae7eede7e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO17-Pad30))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  30 [<no net>] di U1",
+                    "pos": {
+                        "x": 102.3,
+                        "y": 133.46
+                    },
+                    "uuid": "68dfbe0a-762b-4dc2-a2a9-1d329c802d34"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO16-Pad31))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  31 [<no net>] di U1",
+                    "pos": {
+                        "x": 102.3,
+                        "y": 130.92
+                    },
+                    "uuid": "fe54c34d-49d0-455d-b0d4-3ba6b371f99b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO4-Pad32))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  32 [<no net>] di U1",
+                    "pos": {
+                        "x": 102.3,
+                        "y": 128.38
+                    },
+                    "uuid": "fedd772a-2d16-491c-ae06-da006be7e097"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO0-Pad33))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  33 [<no net>] di U1",
+                    "pos": {
+                        "x": 102.3,
+                        "y": 125.84
+                    },
+                    "uuid": "2dab7641-882f-470b-bfd4-2e5a19796bc6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO2-Pad34))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  34 [<no net>] di U1",
+                    "pos": {
+                        "x": 102.3,
+                        "y": 123.3
+                    },
+                    "uuid": "d1f0091d-39fd-416a-b534-c7dc756ee700"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO15-Pad35))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  35 [<no net>] di U1",
+                    "pos": {
+                        "x": 102.3,
+                        "y": 120.76
+                    },
+                    "uuid": "d5e6b7c1-992f-4c6b-b5d0-2df4bc5aafb1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO8{slash}SD1-Pad36))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  36 [<no net>] di U1",
+                    "pos": {
+                        "x": 102.3,
+                        "y": 118.22
+                    },
+                    "uuid": "6e412f71-bd23-421e-809d-de1999ea2dc0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO7{slash}SD0-Pad37))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  37 [<no net>] di U1",
+                    "pos": {
+                        "x": 102.3,
+                        "y": 115.68
+                    },
+                    "uuid": "0c38eef8-0afc-498e-996b-52669bfba397"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Alla piazzola manca il collegamento dato dallo schema (unconnected-(U1-GPIO6{slash}CLK-Pad38))",
+            "items": [
+                {
+                    "description": "Piazzola PTH  38 [<no net>] di U1",
+                    "pos": {
+                        "x": 102.3,
+                        "y": 113.14
+                    },
+                    "uuid": "2e59a39a-d4fc-4c0f-b594-c1e9327e57fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        }
+    ],
+    "source": "APEX-Ricevente.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "I'impronta 'ESP32_DevKitC_38P_Socket_W25.4mm' non corrisponde alla copia nella libreria 'APEX-moduli'",
+            "items": [
+                {
+                    "description": "Impronta U1",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 136.0
+                    },
+                    "uuid": "3d8b50bb-c30a-4875-aaeb-74e91b4180bb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}

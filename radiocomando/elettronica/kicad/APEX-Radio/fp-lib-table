@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "APEX-moduli")(type "KiCad")(uri "${KIPRJMOD}/../APEX-moduli.pretty")(options "")(descr "Impronte APEX"))
+)

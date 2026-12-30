@@ -1,0 +1,12 @@
+References,Quantity,Value,Footprint
+"C1,C3",2,100n,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+C2,1,470u 16V,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm
+J1,1,ESC (S + -),Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+J2,1,SERVO LD-20MG (S + -),Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+J3,1,LIPO_SENSE (+ -),Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+J4,1,UBEC 6V (x + -),Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+"R1,R3",2,220,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+"R2,R4",2,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R5,1,100k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R6,1,33k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+U1,1,ESP32 DevKit 38P USB-C,APEX-moduli:ESP32_DevKitC_38P_Socket_W25.4mm

@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "APEX-moduli")(type "KiCad")(uri "${KIPRJMOD}/../APEX-moduli.kicad_sym")(options "")(descr "Moduli APEX"))
+)

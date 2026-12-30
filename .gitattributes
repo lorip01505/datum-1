@@ -1,0 +1,34 @@
+# Testo: fine riga normalizzata
+*.md        text eol=lf
+*.txt       text eol=lf
+*.json      text eol=lf
+*.csv       text eol=lf
+*.ini       text eol=lf
+*.c         text eol=lf
+*.cpp       text eol=lf
+*.h         text eol=lf
+*.ps1       text eol=crlf
+*.kicad_pro text eol=lf
+*.kicad_sch text eol=lf
+*.kicad_pcb text eol=lf
+*.kicad_sym text eol=lf
+*.kicad_mod text eol=lf
+*-lib-table text eol=lf
+
+# Binari: niente conversioni né diff testuali
+*.SLDPRT    binary
+*.SLDASM    binary
+*.sldprt    binary
+*.sldasm    binary
+*.step      binary
+*.stl       binary
+*.3mf       binary
+*.glb       binary
+*.zip       binary
+*.pdf       binary
+*.png       binary
+*.jpg       binary
+*.ttf       binary
+
+# I gerber sono testo ma vanno lasciati identici a come li genera KiCad
+radiocomando/elettronica/produzione-ricevente-rev-c/gerbers/* -text

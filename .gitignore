@@ -1,0 +1,28 @@
+# --- Firmware (PlatformIO, build sul PC) ---
+.pio/
+.vscode/
+radiocomando/firmware/build_host/
+*.o
+*.exe
+*.elf
+*.map
+
+# Chiavi radio vere: MAI su git (si parte da apex_keys.example.h)
+radiocomando/firmware/lib/apex_core/src/apex_keys.h
+
+# --- KiCad: file locali e copie automatiche ---
+*.kicad_prl
+*-backups/
+fp-info-cache
+*.lck
+_autosave-*
+*.bak
+
+# --- SOLIDWORKS: file temporanei e di blocco ---
+~$*
+*.swbak
+
+# --- Sistema operativo ---
+Thumbs.db
+desktop.ini
+.DS_Store
