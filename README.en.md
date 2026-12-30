@@ -34,6 +34,6 @@ The car can also be driven with any off-the-shelf 2-channel radio: the DATUM-1 t
 
 **Status:** complete as a digital design (CAD rebuilds cleanly, manuals generated from the models, PCB passes ERC/DRC, firmware builds and passes host tests). Physical testing is in progress: see `docs/stato-e-verifiche.md` before ordering parts.
 
-**License (proposed):** CC BY-NC-SA 4.0 for hardware, print files, documentation and images; MIT for firmware. See [LICENSE.md](LICENSE.md) and [TERZE-PARTI.md](TERZE-PARTI.md). The CAD was made with SOLIDWORKS Student Edition (non-commercial use). The design is original; the only exceptions are the downloaded CAD models of four off-the-shelf parts (motor, ESC, shock internals, differential), listed file by file with author and link in [TERZE-PARTI.md](TERZE-PARTI.md#in-english). They remain their authors' property.
+**License:** CC BY-NC-SA 4.0 for hardware, print files, documentation and images; MIT for firmware. See [LICENSE.md](LICENSE.md) and [TERZE-PARTI.md](TERZE-PARTI.md). The CAD was made with SOLIDWORKS Student Edition (non-commercial use). The design is original; the only exceptions are the downloaded CAD models of four off-the-shelf parts (motor, ESC, shock internals, differential), listed file by file with author and link in [TERZE-PARTI.md](TERZE-PARTI.md#in-english). They remain their authors' property.
 
 A project by **Lorenzo Pirini** · [lorenzopirini.com](https://www.lorenzopirini.com/)

@@ -45,7 +45,7 @@ datum-1/
 ├── docs/
 │   ├── stato-e-verifiche.md cosa è verificato e cosa va controllato sui pezzi veri
 │   └── immagini/            immagini usate in questi README
-├── LICENSE.md               licenze (proposta) · LICENSES/ testi completi
+├── LICENSE.md               licenze · LICENSES/ testi completi
 ├── TERZE-PARTI.md           componenti e modelli non disegnati in questo progetto
 └── CHANGELOG.md
 ```
@@ -78,7 +78,7 @@ Il **collaudo fisico è in corso**: alcune misure (lunghezza degli ammortizzator
 
 ## Licenza
 
-Proposta (da confermare prima della pubblicazione): **CC BY-NC-SA 4.0** per hardware, file di stampa, documentazione e immagini; **MIT** per il firmware. Dettagli in [LICENSE.md](LICENSE.md) e [TERZE-PARTI.md](TERZE-PARTI.md).
+**CC BY-NC-SA 4.0** per hardware, file di stampa, documentazione e immagini; **MIT** per il firmware. Dettagli in [LICENSE.md](LICENSE.md) e [TERZE-PARTI.md](TERZE-PARTI.md).
 
 Il progetto è originale. Fanno eccezione solo i modelli 3D di quattro componenti che si comprano già fatti (motore, ESC, interni degli ammortizzatori, differenziale), scaricati da librerie online: sono elencati uno per uno in [TERZE-PARTI.md](TERZE-PARTI.md) con autore e link, e restano dei loro autori.
 

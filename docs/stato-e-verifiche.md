@@ -7,6 +7,9 @@ Aggiornato al 30 dicembre 2026.
 **Auto**
 - Assieme SOLIDWORKS: 276 componenti, ricostruzione senza errori, nessun accoppiamento in errore.
 - Dopo il ridisegno dei modelli di servo, squadretta, giunti CVD, tirante e batteria (versione 1.0.1): sterzo e sospensione provati muovendo l'assieme, con la stessa corsa di prima; nessuna compenetrazione dei pezzi ridisegnati con quelli vicini.
+- Sterzo provato nel CAD su tutta la corsa del modello: tutto a destra la ruota interna gira di 20,2° e l'esterna di 15,2°, tutto a sinistra 18,4° e 14,2°, passando dal centro senza errori. La ruota interna gira più dell'esterna, come serve in curva.
+
+  ![Sterzo nel CAD: tutto a destra, dritto, tutto a sinistra](immagini/sterzo-cad.png)
 - Verifica statica degli innesti ruota: nessuna compenetrazione nei componenti controllati.
 - Manuali generati dai modelli 3D. Un test controlla che ogni vite abbia lo spazio per entrare nel suo passo e che le quantità tornino.
 - Progetto di stampa calcolato in Bambu Studio: 4 piatti, 24 pezzi, ≈ 19 h 12 min, ≈ 493 g.

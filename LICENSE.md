@@ -1,8 +1,6 @@
 # Licenze
 
-> **Proposta da confermare prima di rendere pubblica la repository.** Lorenzo Pirini, autore del progetto, può scegliere licenze diverse: in quel caso aggiorna questo file e la cartella `LICENSES/`.
-
-| Parte | Licenza proposta | Testo |
+| Parte | Licenza | Testo |
 |---|---|---|
 | Hardware: modelli CAD (`*/cad/`), file di stampa (`*/stampa-3d/`), modelli 3D (`*/modello-3d/`), elettronica (`radiocomando/elettronica/`) | **CC BY-NC-SA 4.0** — Attribuzione, Non commerciale, Condividi allo stesso modo | [`LICENSES/CC-BY-NC-SA-4.0.txt`](LICENSES/CC-BY-NC-SA-4.0.txt) |
 | Documentazione e immagini (`*/manuali/`, `docs/`, README) | **CC BY-NC-SA 4.0** | [`LICENSES/CC-BY-NC-SA-4.0.txt`](LICENSES/CC-BY-NC-SA-4.0.txt) |

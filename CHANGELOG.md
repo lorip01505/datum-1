@@ -5,6 +5,8 @@
 - **Auto, CAD:** ridisegnati da zero, come modelli di ingombro originali, gli 8 componenti comprati di cui non si trovava l'autore: servo LD-20MG, squadretta del servo, giunti CVD (albero, assale, nucleo), tirante sterzo, sfera dello snodo e batteria. Stessi file, stesse origini e stesse quote di montaggio; schizzi completamente quotati.
 - Accoppiamenti ricollegati alla nuova geometria, nessun errore. Sterzo e sospensione si muovono come prima: stessa corsa e stessi fine corsa.
 - Nel nucleo del giunto CVD il foro del perno trasversale ora è esattamente a squadra (nel vecchio modello era storto di circa 0,8°).
+- Sterzo provato su tutta la corsa del modello (destra, centro, sinistra); nel README del CAD è spiegato come muoverlo.
+- Licenze confermate: CC BY-NC-SA 4.0 per hardware e documentazione, MIT per il firmware. Repository resa pubblica.
 - Aggiornati l'assieme STEP e il modello `datum-1-auto.glb`. Restano scaricati solo i modelli di motore, ESC, interni degli ammortizzatori e differenziale (vedi `TERZE-PARTI.md`).
 
 ## 1.0.0 — 29 dicembre 2026
