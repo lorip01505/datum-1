@@ -6,7 +6,7 @@ This repository holds the whole project: native CAD, neutral STEP files, print-r
 
 🌐 Website with 3D film, spec sheet and free view: **[rc.lorenzopirini.com](https://rc.lorenzopirini.com/)** · 🇮🇹 [Versione italiana](README.md)
 
-![DATUM-1](docs/immagini/datum-1-auto.jpg)
+[![DATUM-1: the car and the transmitter](docs/immagini/datum-1-film.gif)](https://rc.lorenzopirini.com/)
 
 | | Car (`auto/`) | Transmitter (`radiocomando/`) |
 |---|---|---|

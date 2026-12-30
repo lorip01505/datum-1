@@ -6,7 +6,7 @@ Questa repository contiene tutto il progetto: modelli CAD originali, file neutri
 
 🌐 Sito con film 3D, scheda tecnica e vista libera: **[rc.lorenzopirini.com](https://rc.lorenzopirini.com/)** · 🇬🇧 [English version](README.en.md)
 
-![DATUM-1](docs/immagini/datum-1-auto.jpg)
+[![DATUM-1: l'auto e il radiocomando](docs/immagini/datum-1-film.gif)](https://rc.lorenzopirini.com/)
 
 ---
 
@@ -14,7 +14,7 @@ Questa repository contiene tutto il progetto: modelli CAD originali, file neutri
 
 | | L'auto | Il radiocomando |
 |---|---|---|
-| | ![Auto](docs/immagini/auto-isometrica.png) | ![Radiocomando](docs/immagini/datum-1-radiocomando.jpg) |
+| | ![Auto](docs/immagini/auto-isometrica.png) | ![Radiocomando](docs/immagini/radiocomando-isometrica.png) |
 | Cos'è | Auto RC 2WD in scala 1:10 circa, telaio e sospensioni stampati | Radiocomando a pistola con schermo tattile e volantino |
 | Ingombro | ≈ 389 × 313 × 119 mm, passo 300 mm | 138 × 89 × 185 mm, volantino compreso |
 | Pezzi stampati | 24 (15 diversi), PETG in tre colori | 10, PETG nero e arancio + TPU |
